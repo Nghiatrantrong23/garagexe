@@ -1,0 +1,5 @@
+PyQt5>=5.15
+psycopg2-binary>=2.9
+bcrypt>=4.0
+pytest>=8.0
+openpyxl>=3.1,<4
